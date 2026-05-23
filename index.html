@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Cozy Corner Café</title>
+  <!-- Google Fonts untuk font modern -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- Header & Navigation -->
+  <header>
+    <div class="logo">Cozy<span>Corner</span></div>
+    <button class="menu-toggle" id="mobile-menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+    <nav class="navbar" id="nav-links">
+      <a href="#home" class="nav-item active">Home</a>
+      <a href="#about" class="nav-item">About</a>
+      <a href="#menu" class="nav-item">Menu</a>
+      <a href="#contact" class="nav-item">Contact</a>
+    </nav>
+  </header>
+
+  <!-- 1. Home Page -->
+  <section id="home" class="page-section active-section">
+    <div class="hero">
+      <h1>Escape the Ordinary.</h1>
+      <p>Your sanctuary for artisanal coffee, fresh ingredients, and genuine smiles. Perfect for studies, work sessions, or connecting with loved ones.</p>
+      <a href="#menu" class="btn">Explore Our Menu</a>
+    </div>
+
+    <div class="container">
+      <h2 class="section-title">Guest Favorites</h2>
+      <div class="grid">
+        <div class="card">
+          <div class="card-icon">☕</div>
+          <h3>Signature Latte</h3>
+          <p>Velvety smooth espresso blended with perfectly steamed milk and a secret touch of vanilla bean.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon">🥐</div>
+          <h3>Butter Croissant</h3>
+          <p>Flaky, golden, and incredibly buttery layers. Baked fresh, every single morning.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon">🥑</div>
+          <h3>Avocado Smash</h3>
+          <p>Toasted artisanal sourdough topped with crushed avocado, feta crumbles, and chili flakes.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. About Page -->
+  <section id="about" class="page-section">
+    <div class="container">
+      <h2 class="section-title">Our Story</h2>
+      <div class="about-wrapper">
+        <div class="about-content">
+          <p>We started in 2024 with a passion for community and excellent coffee. Cozy Corner Café isn't just a shop; it's a labor of love.</p>
+          <p>We envisioned a space where flavors bring people together, where baristas know your name, and where time seems to slow down just enough.</p>
+
+          <div class="about-beliefs">
+            <h3>What Defines Us</h3>
+            <div class="grid">
+              <div class="card">
+                <h4>Local Soul</h4>
+                <p>We source every bean and leaf with care, supporting local farmers and local flavor.</p>
+              </div>
+              <div class="card">
+                <h4>Eco-Conscious</h4>
+                <p>Our commitment extends beyond flavor, prioritizing sustainable practices in everything we do.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="about-image"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. Menu Page -->
+  <section id="menu" class="page-section">
+    <div class="container">
+      <h2 class="section-title">Crafted Menu</h2>
+
+      <div class="menu-container">
+        <!-- Breakfast -->
+        <div class="menu-category">
+          <h3>Morning Starters</h3>
+          <div class="menu-item-wrapper">
+            <div class="menu-item">
+              <span>Classic Pancake Stack</span>
+              <span class="menu-price">$11.00</span>
+            </div>
+            <p class="menu-desc">Three fluffy buttermilk pancakes, maple syrup, fresh berries.</p>
+          </div>
+
+          <div class="menu-item-wrapper">
+            <div class="menu-item">
+              <span>Gourmet Omelette</span>
+              <span class="menu-price">$12.50</span>
+            </div>
+            <p class="menu-desc">Three eggs, aged cheddar, Swiss spinach, wild mushrooms.</p>
+          </div>
+        </div>
+
+        <!-- Lunch -->
+        <div class="menu-category">
+          <h3>Midday Bites</h3>
+          <div class="menu-item-wrapper">
+            <div class="menu-item">
+              <span>Corner Club Sandwich</span>
+              <span class="menu-price">$15.00</span>
+            </div>
+            <p class="menu-desc">Grilled chicken breast, crisp bacon, avocado, garlic aioli.</p>
+          </div>
+
+          <div class="menu-item-wrapper">
+            <div class="menu-item">
+              <span>Garden Harvest Salad</span>
+              <span class="menu-price">$13.50</span>
+            </div>
+            <p class="menu-desc">Mixed local greens, crisp apples, walnuts, goat cheese, balsamic glaze.</p>
+          </div>
+        </div>
+
+        <!-- Drinks & Desserts -->
+        <div class="menu-category">
+          <h3>Drinks & Treats</h3>
+          <div class="menu-item-wrapper">
+            <div class="menu-item">
+              <span>Barista Cappuccino</span>
+              <span class="menu-price">$6.00</span>
+            </div>
+            <p class="menu-desc">Rich espresso, silky steamed milk, dense foam cap.</p>
+          </div>
+
+          <div class="menu-item-wrapper">
+            <div class="menu-item">
+              <span>Warm Fudge Brownie</span>
+              <span class="menu-price">$7.00</span>
+            </div>
+            <p class="menu-desc">Double chocolate brownie, vanilla bean ice cream, caramel drizzle.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. Contact Page -->
+  <section id="contact" class="page-section">
+    <div class="container">
+      <h2 class="section-title">Connect With Us</h2>
+      <div class="contact-wrapper">
+
+        <!-- Contact Info -->
+        <div class="contact-info">
+          <h3>We'd love to hear from you</h3>
+          <p><strong>📍</strong> 123 Coffee Lane, Neighborhood Town</p>
+          <p><strong>📞</strong> (555) 123-4567</p>
+          <p><strong>✉️</strong> hello@cozycorner.cafe</p>
+          <p><strong>🕒</strong> Mon - Sun: 7:00 AM - 6:00 PM</p>
+        </div>
+
+        <!-- Contact Form -->
+        <form class="contact-form" id="cafeForm">
+          <div class="form-group">
+            <label for="name">Your Name</label>
+            <input type="text" id="name" required>
+          </div>
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" required>
+          </div>
+          <div class="form-group">
+            <label for="message">What's on your mind?</label>
+            <textarea id="message" rows="5" required></textarea>
+          </div>
+          <button type="submit" class="btn">Send Message</button>
+        </form>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2026 Cozy Corner Café. We believe in good coffee and great company.</p>
+    <div class="social-links">
+      <a href="#">Instagram</a>
+      <a href="#">Facebook</a>
+      <a href="#">Google Maps</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
